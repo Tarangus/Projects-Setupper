@@ -40,7 +40,7 @@ std::optional<std::string> FileDialog::select_folder(const std::string &initial_
             pFileOpen->SetOptions(dwOptions | FOS_PICKFOLDERS | FOS_PATHMUSTEXIST);
         }
 
-        // Устанавливаем стартовую папку, если она существует
+        // Set base folder if exist
         if (!initial_dir.empty())
         {
             std::error_code ec;

@@ -7,8 +7,17 @@ namespace fs = std::filesystem;
 
 namespace
 {
-bool write_file(const fs::path &path, const std::string &content)
+/**@brief OverWrite existing file and backuping prev file into .bak  */
+bool write_file_safe(const fs::path &path, const std::string &content)
 {
+    std::error_code ec;
+    if (fs::exists(path, ec) && fs::is_regular_file(path, ec))
+    {
+        fs::path backup_path = path;
+        backup_path += ".bak";
+        fs::copy_file(path, backup_path, fs::copy_options::overwrite_existing, ec);
+    }
+
     std::ofstream out(path, std::ios::binary);
     if (!out.is_open())
         return false;
@@ -34,19 +43,21 @@ bool TemplateEngine::generate(const ProjectConfig &cfg,
         return false;
     }
 
-    const char *std_nums[] = {"17", "20", "23"};
+    const char *std_nums[] = {"11", "14", "17", "20", "23"}; // std
     const char *cxx_bins[] = {"clang++", "g++", "cl"};
     std::string std_num    = std_nums[cfg.std_idx];
     std::string cxx_bin    = cxx_bins[cfg.compiler_idx];
 
+    /** Hello, World template */
     std::string main_cpp = std::format("#include <iostream>\n\n"
                                        "int main() {{\n"
                                        "    std::cout << \"Hello from {} (C++{})!\\n\";\n"
                                        "    return 0;\n"
                                        "}}\n",
                                        cfg.project_name, std_num);
-    write_file(src_dir / "main.cpp", main_cpp);
+    write_file_safe(src_dir / "main.cpp", main_cpp);
 
+    /** CMakeLists.txt template */
     if (cfg.build_system_idx == 0)
     {
         std::string cmake =
@@ -63,7 +74,7 @@ bool TemplateEngine::generate(const ProjectConfig &cfg,
         {
             cmake += std::format("# Clang resource dir: {}\n", tools.clang_resource_dir);
         }
-        write_file(root / "CMakeLists.txt", cmake);
+        write_file_safe(root / "CMakeLists.txt", cmake);
     }
     else
     {
@@ -75,12 +86,13 @@ bool TemplateEngine::generate(const ProjectConfig &cfg,
                                            "clean:\n"
                                            "\trm -f $(TARGET) $(TARGET).exe\n",
                                            cxx_bin, std_num, cfg.extra_flags, cfg.project_name);
-        write_file(root / "Makefile", makefile);
+        write_file_safe(root / "Makefile", makefile);
     }
 
+    /** clang-format support */
     if (cfg.enable_clang_format)
     {
-        write_file(root / ".clang-format", cfg.clang_format_buf);
+        write_file_safe(root / ".clang-format", cfg.clang_format_buf);
     }
 
     out_message = "Generated clean C++ architecture in: " + root.string();

@@ -6,4 +6,4 @@ CompileFlags:
     - "--target=x86_64-w64-mingw32"
     - "--gcc-toolchain=C:/mingw64"
     - "-IC:/mingw64/include/SDL"
-    - "-IC:/Coding/ENGINE/vendored"
+    - "-I../src"

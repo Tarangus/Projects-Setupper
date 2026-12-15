@@ -4,11 +4,8 @@
 #include "services/EnvScanner.hpp"
 #include "services/FileDialog.hpp"
 #include "services/TemplateEngine.hpp"
-
-
 #include <filesystem>
 #include <imgui.h>
-
 
 namespace fs = std::filesystem;
 
@@ -16,8 +13,12 @@ MainWindow::MainWindow() { EnvScanner::scan_async(tools_, tools_mutex_); }
 
 void MainWindow::render()
 {
-    ImGui::SetNextWindowPos(ImVec2(20, 20), ImGuiCond_FirstUseEver);
-    ImGui::SetNextWindowSize(ImVec2(660, 680), ImGuiCond_FirstUseEver);
+    auto &winStyle = ImGui::GetStyle();
+
+    winStyle.WindowMinSize = {960, 800};
+    winStyle.FontScaleMain = 1.5f;
+    ImGui::SetWindowPos(ImVec2(ImGui::GetWindowWidth() / 2, ImGui::GetWindowHeight() / 2),
+                        ImGuiCond_FirstUseEver);
     ImGui::Begin("C++ Project Setup Wizard");
 
     // 1. Environment Status & Missing Tool Installer
