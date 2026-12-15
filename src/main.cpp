@@ -8,7 +8,8 @@
 
 int main()
 {
-    if (!glfwInit()) {
+    if (!glfwInit())
+    {
         std::cerr << "Failed to initialize GLFW\n";
         return 1;
     }
@@ -17,8 +18,9 @@ int main()
     glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
     glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
 
-    GLFWwindow* window = glfwCreateWindow(1140, 740, "Project Setup Wizard", nullptr, nullptr);
-    if (!window) {
+    GLFWwindow *window = glfwCreateWindow(1140, 740, "Project Setup Wizard", nullptr, nullptr);
+    if (!window)
+    {
         glfwTerminate();
         return 1;
     }
@@ -34,7 +36,8 @@ int main()
 
     MainWindow main_window;
 
-    while (!glfwWindowShouldClose(window)) {
+    while (!glfwWindowShouldClose(window))
+    {
         glfwPollEvents();
 
         ImGui_ImplOpenGL3_NewFrame();

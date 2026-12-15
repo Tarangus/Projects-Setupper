@@ -5,12 +5,13 @@
 #include <mutex>
 #include <vector>
 
-class MainWindow {
-public:
+class MainWindow
+{
+  public:
     MainWindow();
     void render();
 
-private:
+  private:
     ProjectConfig cfg_;
     ToolchainReport tools_;
     std::mutex tools_mutex_;
