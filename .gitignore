@@ -23,3 +23,5 @@ compile_commands.json
 *.lib
 *.pdb
 *.ps1
+*.clangd
+*.clang-format
