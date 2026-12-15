@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# C++ Project Setup Wizard
 
 Lightweight desktop utility built with **C++** and **Dear ImGui** to scaffold, configure, and verify C++ projects.
@@ -21,3 +22,7 @@ Lightweight desktop utility built with **C++** and **Dear ImGui** to scaffold, c
 1. Copy Dear ImGui source files (imgui*.cpp, imgui*.h) and backends (imgui_impl_glfw.*, imgui_impl_opengl3.*) into third_party/imgui/.
 2. Configure and build:
    cmake -B build -G Ninja && cmake --build build
+=======
+# Projects-Setupper
+Gui application for setupping projects, if you didn't use IDE. or use, it have some useful stuff like download missed libs, tools etc.
+>>>>>>> 26c3386c0037c36bab2d1619a1889f187ab4c879
