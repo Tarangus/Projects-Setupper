@@ -10,12 +10,12 @@ Lightweight desktop utility built with **C++** and **Dear ImGui** to scaffold, c
 - **Async Test Build:** Runs verification builds in a background thread with live log output.
 
 ## Project Structure
-- CMakeLists.txt вЂ” Root build configuration
-- src/main.cpp вЂ” Application entry point & GLFW/OpenGL3 setup
-- src/core/ вЂ” ProjectConfig & ArchitectureGuard
-- src/services/ вЂ” EnvScanner, TemplateEngine, BuildRunner
-- src/ui/ вЂ” Dear ImGui views (MainWindow)
-- third_party/imgui/ вЂ” Dear ImGui source & GLFW/OpenGL3 backends
+- CMakeLists.txt     ▬    Root build configuration
+- src/main.cpp       ▬    Application entry point & GLFW/OpenGL3 setup
+- src/core/          ▬    ProjectConfig & ArchitectureGuard
+- src/services/      ▬    EnvScanner, TemplateEngine, BuildRunner
+- src/ui/            ▬    Dear ImGui views (MainWindow)
+- third_party/imgui/ ▬    Dear ImGui source & GLFW/OpenGL3 backends
 
 ## Build Instructions
 1. Copy Dear ImGui source files (imgui*.cpp, imgui*.h) and backends (imgui_impl_glfw.*, imgui_impl_opengl3.*) into third_party/imgui/.
