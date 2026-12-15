@@ -1,4 +1,5 @@
-﻿#include "MainWindow.hpp"
+﻿#include "services/FileDialog.hpp"
+#include "MainWindow.hpp"
 #include "core/ArchitectureGuard.hpp"
 #include "services/BuildRunner.hpp"
 #include "services/EnvScanner.hpp"
@@ -16,7 +17,7 @@ MainWindow::MainWindow() {
 void MainWindow::render() {
     ImGui::SetNextWindowPos(ImVec2(20, 20), ImGuiCond_FirstUseEver);
     ImGui::SetNextWindowSize(ImVec2(660, 680), ImGuiCond_FirstUseEver);
-    ImGui::Begin("C++20 Project Setup Wizard");
+    ImGui::Begin("C++ Project Setup Wizard");
 
     // 1. Environment Status & Missing Tool Installer
     ToolchainReport snapshot;
@@ -57,19 +58,17 @@ void MainWindow::render() {
 
     // 2. Project Configuration
     ImGui::InputText("Project Name", cfg_.project_name, sizeof(cfg_.project_name));
-    ImGui::InputText("Target Directory", cfg_.target_dir, sizeof(cfg_.target_dir));
 
-    const char* compilers[] = {"Clang", "GCC", "MSVC"};
-    ImGui::Combo("Compiler", &cfg_.compiler_idx, compilers, IM_ARRAYSIZE(compilers));
-
-    const char* standards[] = {"C++17", "C++20", "C++23"};
-    ImGui::Combo("C++ Standard", &cfg_.std_idx, standards, IM_ARRAYSIZE(standards));
-
-    const char* builds[] = {"CMake", "Makefile"};
-    ImGui::Combo("Build System", &cfg_.build_system_idx, builds, IM_ARRAYSIZE(builds));
-
-    ImGui::Checkbox("Generate .clang-format", &cfg_.enable_clang_format);
+    ImGui::InputText("##TargetDir", cfg_.target_dir, sizeof(cfg_.target_dir));
     ImGui::SameLine();
+    if (ImGui::Button("Browse...")) {
+        if (auto chosen = FileDialog::select_folder(cfg_.target_dir)) {
+            std::snprintf(cfg_.target_dir, sizeof(cfg_.target_dir), "%s", chosen->c_str());
+        }
+    }
+    ImGui::SameLine();
+    ImGui::Text("Target Directory");
+
     if (ImGui::Button("Build & Format Settings...")) {
         cfg_.show_build_settings = !cfg_.show_build_settings;
     }

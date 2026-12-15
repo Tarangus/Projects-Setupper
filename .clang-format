@@ -1,8 +1,11 @@
-﻿Language: Cpp
-BasedOnStyle: LLVM
+﻿BasedOnStyle: LLVM
+BreakBeforeBraces: Allman
 IndentWidth: 4
-TabWidth: 4
-UseTab: Never
 ColumnLimit: 100
-AccessModifierOffset: -4
-AllowShortFunctionsOnASingleLine: Empty
+BinPackParameters: false
+AllowAllParametersOfDeclarationOnNextLine: false
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments:
+  Enabled: true
+  AcrossEmptyLines: false
+  AcrossComments: true

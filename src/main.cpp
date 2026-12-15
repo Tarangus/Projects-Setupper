@@ -6,7 +6,8 @@
 #include <imgui_impl_opengl3.h>
 #include <iostream>
 
-int main() {
+int main()
+{
     if (!glfwInit()) {
         std::cerr << "Failed to initialize GLFW\n";
         return 1;
@@ -16,7 +17,7 @@ int main() {
     glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 3);
     glfwWindowHint(GLFW_OPENGL_PROFILE, GLFW_OPENGL_CORE_PROFILE);
 
-    GLFWwindow* window = glfwCreateWindow(1140, 740, "C++20 Project Setup Wizard", nullptr, nullptr);
+    GLFWwindow* window = glfwCreateWindow(1140, 740, "Project Setup Wizard", nullptr, nullptr);
     if (!window) {
         glfwTerminate();
         return 1;
