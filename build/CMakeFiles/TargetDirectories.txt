@@ -1,0 +1,3 @@
+C:/Coding/Setupper/build/CMakeFiles/Setupper.dir
+C:/Coding/Setupper/build/CMakeFiles/edit_cache.dir
+C:/Coding/Setupper/build/CMakeFiles/rebuild_cache.dir

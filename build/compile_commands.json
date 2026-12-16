@@ -1,0 +1,80 @@
+[
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\main.cpp.obj -c C:\\Coding\\Setupper\\src\\main.cpp",
+  "file": "C:/Coding/Setupper/src/main.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\core\\ArchitectureGuard.cpp.obj -c C:\\Coding\\Setupper\\src\\core\\ArchitectureGuard.cpp",
+  "file": "C:/Coding/Setupper/src/core/ArchitectureGuard.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/core/ArchitectureGuard.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\services\\EnvScanner.cpp.obj -c C:\\Coding\\Setupper\\src\\services\\EnvScanner.cpp",
+  "file": "C:/Coding/Setupper/src/services/EnvScanner.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/services/EnvScanner.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\services\\TemplateEngine.cpp.obj -c C:\\Coding\\Setupper\\src\\services\\TemplateEngine.cpp",
+  "file": "C:/Coding/Setupper/src/services/TemplateEngine.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/services/TemplateEngine.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\services\\BuildRunner.cpp.obj -c C:\\Coding\\Setupper\\src\\services\\BuildRunner.cpp",
+  "file": "C:/Coding/Setupper/src/services/BuildRunner.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/services/BuildRunner.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\services\\FileDialog.cpp.obj -c C:\\Coding\\Setupper\\src\\services\\FileDialog.cpp",
+  "file": "C:/Coding/Setupper/src/services/FileDialog.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/services/FileDialog.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\src\\ui\\MainWindow.cpp.obj -c C:\\Coding\\Setupper\\src\\ui\\MainWindow.cpp",
+  "file": "C:/Coding/Setupper/src/ui/MainWindow.cpp",
+  "output": "CMakeFiles/Setupper.dir/src/ui/MainWindow.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui_draw.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui_draw.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui_draw.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui_tables.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui_tables.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui_tables.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui_widgets.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui_widgets.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui_widgets.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui_impl_glfw.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui_impl_glfw.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui_impl_glfw.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui_impl_glfw.cpp.obj"
+},
+{
+  "directory": "C:/Coding/Setupper/build",
+  "command": "C:\\mingw64\\bin\\c++.exe  @CMakeFiles/Setupper.dir/includes_CXX.rsp -std=gnu++20 -o CMakeFiles\\Setupper.dir\\third_party\\imgui\\imgui_impl_opengl3.cpp.obj -c C:\\Coding\\Setupper\\third_party\\imgui\\imgui_impl_opengl3.cpp",
+  "file": "C:/Coding/Setupper/third_party/imgui/imgui_impl_opengl3.cpp",
+  "output": "CMakeFiles/Setupper.dir/third_party/imgui/imgui_impl_opengl3.cpp.obj"
+}
+]
