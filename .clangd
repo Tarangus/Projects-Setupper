@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://json.schemastore.org/clangd.json
+Documentation:
+  CommentFormat: Doxygen
+CompileFlags:
+  Add:
+    - "--target=x86_64-w64-mingw32"
+    - "--gcc-toolchain=C:/mingw64"
+    - "-IC:/mingw64/include/SDL"
+    - "-I../src"

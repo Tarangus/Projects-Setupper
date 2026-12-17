@@ -1,0 +1,28 @@
+﻿# Build directories
+build/
+cmake-build-*/
+out/
+bin/
+
+# IDE & Editors
+.vs/
+.zed/
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+
+# Binaries & Object files
+*.exe
+*.dll
+*.so
+*.dylib
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ps1
+*.clangd
+*.clang-format
+*.ini
